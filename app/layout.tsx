@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 
+import { SiteAnalytics } from "@/components/analytics/SiteAnalytics";
 import { Footer } from "@/components/layout/Footer";
 import { Navbar } from "@/components/layout/Navbar";
 import { SkipLink } from "@/components/layout/SkipLink";
@@ -53,10 +54,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           crossOrigin=""
         />
         <link rel="dns-prefetch" href="https://cdn.prod.website-files.com" />
-        <link rel="preconnect" href="https://play.gumlet.io" />
         <link rel="dns-prefetch" href="https://play.gumlet.io" />
       </head>
       <body className="min-h-full bg-background text-white">
+        <SiteAnalytics />
         <JsonLd data={organizationJsonLd} />
         <JsonLd data={faqJsonLd} />
         <SkipLink />

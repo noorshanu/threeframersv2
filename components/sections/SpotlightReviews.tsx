@@ -23,7 +23,9 @@ export function SpotlightReviews() {
                   <footer className="mt-auto pt-8">
                     <cite className="not-italic">
                       <p className="font-semibold text-white">{review.name}</p>
-                      <p className="mt-1 text-sm text-grey-2">{review.role}</p>
+                      {review.role ? (
+                        <p className="mt-1 text-sm text-grey-2">{review.role}</p>
+                      ) : null}
                     </cite>
                   </footer>
                 </blockquote>

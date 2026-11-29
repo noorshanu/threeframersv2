@@ -1,16 +1,19 @@
 export const SITE_NAME = "Thr33 Frames";
 
 export const SITE_DESCRIPTION =
-  "Scaling brands for niche authorities with world class organic content. Currently working with personal brands, funded startups, Crypto/trading ventures and much more.";
+  "Short-form and long-form video editing for founders, podcasters and experts. Retainers from $900/mo. Book a call.";
 
+/** Primary production domain (live site). Set NEXT_PUBLIC_SITE_URL in deploy env if needed. */
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.thr33frames.com";
-
-export const CAL_DISCOVERY_URL = "https://cal.com/harsh-mehta-wspfeh/30min";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.thr33framess.com";
 
 export const CONTACT_EMAIL = "connectwith@thr33framess.com";
 export const CONTACT_PHONE = "+919669223715";
 export const CONTACT_PHONE_DISPLAY = "+91 96692 23715";
+export const CONTACT_WHATSAPP_URL = `https://wa.me/${CONTACT_PHONE.replace(/\D/g, "")}`;
+export const CONTACT_LINKEDIN_URL =
+  process.env.NEXT_PUBLIC_LINKEDIN_URL ??
+  "https://www.linkedin.com/company/thr33frames/";
 export const CDN_BASE =
   "https://cdn.prod.website-files.com/6778043699a2f913f47628dd";
 
@@ -18,6 +21,7 @@ export const ASSETS = {
   logo: "/logo.png",
   favicon: "/fav.png",
   webclip: "/logo.png",
+  ogImage: "/og-image.png",
   heroGradient: `${CDN_BASE}/68ce5f7fbf72d4300ecf5d59_Clip path group (1).avif`,
   reviewsBg: `${CDN_BASE}/68ce5f7fbf72d4300ecf5d59_Clip path group (1).avif`,
 } as const;
@@ -40,5 +44,9 @@ export const SOCIAL_LINKS = [
   {
     label: "Instagram",
     href: "https://www.instagram.com/thr33frames/",
+  },
+  {
+    label: "LinkedIn",
+    href: CONTACT_LINKEDIN_URL,
   },
 ] as const;

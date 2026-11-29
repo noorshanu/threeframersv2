@@ -2,11 +2,11 @@ import { CDN_BASE } from "./constants";
 import { FLYWHEEL_RING } from "./flywheel-assets";
 
 export const heroContent = {
-  headlineBefore: "The content and distribution system for the",
-  headlineHighlight: "leaders in tech and media",
+  headlineBefore: "Short-form and long-form video editing for",
+  headlineHighlight: "founders, podcasters and experts.",
   description:
-    "Content infrastructure for the companies that define their space. We build and run the machine that earns attention, from production to distribution, across every platform you need to win.",
-  ctaLabel: "Apply to Work With Us",
+    "We edit and repurpose your recordings into platform-ready video—short-form clips, long-form YouTube and podcast edits, and multi-platform repurposing—so you can publish consistently without building an in-house team.",
+  ctaLabel: "Start with a 3-piece trial",
 } as const;
 
 export const stats = [
@@ -25,14 +25,46 @@ export const stats = [
 ] as const;
 
 export const clientLogos = [
-  `${CDN_BASE}/6a451dac86c45a48f3f070a5_study_fetch-removebg-preview.png`,
-  `${CDN_BASE}/6a451e382b80f8bc9ebe63af_maple%20logo.png`,
-  `${CDN_BASE}/6a451d327316606c592c6a07_white%20now.png`,
-  `${CDN_BASE}/68cf67749b59179f7b4a8ce6_stabledash.png`,
-  `${CDN_BASE}/68f8d5e330bb510146f0f15a_mimos.avif`,
-  `${CDN_BASE}/68cf93e4f6cbe30b172356bc_barebone.avif`,
-  `${CDN_BASE}/6a451da3bcf100263dfe9904_emirates%20white.png`,
-  `${CDN_BASE}/68cf9e080a08b5611b0fbd6e_brand-logo-103.svg`,
+  {
+    src: `${CDN_BASE}/6a451dac86c45a48f3f070a5_study_fetch-removebg-preview.png`,
+    alt: "StudyFetch",
+  },
+  {
+    src: `${CDN_BASE}/6a451e382b80f8bc9ebe63af_maple%20logo.png`,
+    alt: "Maple",
+  },
+  {
+    src: `${CDN_BASE}/6a451d327316606c592c6a07_white%20now.png`,
+    alt: "NOW",
+  },
+  {
+    src: `${CDN_BASE}/68cf67749b59179f7b4a8ce6_stabledash.png`,
+    alt: "StableDash",
+  },
+  {
+    src: `${CDN_BASE}/68f8d5e330bb510146f0f15a_mimos.avif`,
+    alt: "Mimos AI",
+  },
+  {
+    src: `${CDN_BASE}/68cf93e4f6cbe30b172356bc_barebone.avif`,
+    alt: "Barebone",
+  },
+  {
+    src: `${CDN_BASE}/6a451da3bcf100263dfe9904_emirates%20white.png`,
+    alt: "Emirates",
+  },
+  {
+    src: `${CDN_BASE}/68cf9e080a08b5611b0fbd6e_brand-logo-103.svg`,
+    alt: "Brand partner",
+  },
+  {
+    src: "/trench_io_transparent_compressed.png",
+    alt: "Trench.io",
+  },
+  {
+    src: "/download%20(8).png",
+    alt: "Henok Abdul",
+  },
 ] as const;
 
 export const trustedReviews = [
@@ -186,84 +218,99 @@ export const spotlightSection = {
 
 export const spotlightReviews = [
   {
-    quote: "The videos are fantastic. Very happy with what's happening.",
-    name: "Andrew Ross Sorkin",
-    role: "American Journalist and Author",
+    quote:
+      "I've enjoyed working with Thr33 Frames. They helped us improve our presence on both YouTube and TikTok, and the results came quicker than we had anticipated. The team puts in genuine effort and takes the work seriously. A few things could have been smoother along the way, but overall, it has been a positive experience and I'm satisfied with the results.",
+    name: "Jannek Wojnarowicz",
+    role: "",
     accentClass: "bg-accent",
   },
   {
     quote:
-      "During our YC period, the launch video drove a lot of hype and customers inbound. Super responsive and proactive team.",
-    name: "Rohit Sirosh",
-    role: "Founder, Mimos AI",
+      "Finding a team that could take our long-form content off our plate wasn't easy, but Thr33 Frames turned out to be a great choice. It took a few rounds for everyone to get on the same page creatively, but once they understood the direction we wanted, the quality really took off. They brought our ideas to life better than we expected, and the consistency since then has been excellent. Really glad we found them!",
+    name: "Henok Abdul",
+    role: "",
     accentClass: "bg-accent-purple",
   },
   {
     quote:
-      "The edits have been amazing, the team does a great job operationally too!",
-    name: "Daniel Del carmen",
-    role: "Creative director, Mike Posner",
+      "We initially brought Thr33 Frames on board for a finance content project, and the team managed to deliver everything ahead of schedule. The turnaround was impressive, and despite a few differences in expectations along the way, they handled the project professionally. The quality of work was good, and we appreciated the team's effort and commitment throughout.",
+    name: "Trench.io",
+    role: "",
     accentClass: "bg-accent-green",
   },
 ] as const;
 
 export const pricingSection = {
-  title: "Three ways to",
-  titleHighlight: "work with us",
-  description:
-    "Every engagement starts with a 3-month commitment. We take on 2-3 new clients per quarter.",
-  tiers: [
+  title: "The",
+  titleHighlight: "Content Studio",
+  description: "Month-to-month. Start with a 3-piece trial.",
+  studioIntro: {
+    frameImage: "/frame1.png",
+    name: "The Content Studio",
+    tagline: "You bring the footage. We make it publish-ready.",
+    description:
+      "Professional video editing and content repurposing for founders, podcasters, and experts—short-form, long-form, and everything in between.",
+  },
+  plans: [
     {
       frameImage: "/frame1.png",
-      name: "The Content Studio",
-      tagline: "You bring the idea. We make people stop scrolling.",
-      description:
-        "Professional video editing, UGC-style creatives, and platform-ready content built around your brand and audience.",
+      name: "Short-form",
+      tagline: "Clips that stop the scroll.",
+      description: "Repurpose recordings into Reels, Shorts, TikTok, and LinkedIn video.",
       features: [
-        "Short-form video editing & repurposing",
-        "UGC videos and creator-style ads",
-        "YouTube long-form editing & thumbnails",
-        "Motion graphics, captions & visual effects",
-        "Custom editing styles for your brand",
-        "Content assets for ads and social media",
-        "Best for brands, creators & agencies",
+        "Short-form editing & repurposing",
+        "Hooks, pacing, and captions",
+        "Platform-native aspect ratios",
+        "Motion graphics & light VFX",
       ],
     },
     {
       frameImage: "/frame2.png",
-      badge: "MOST VERSATILE",
-      name: "The Content Engine",
-      tagline: "Not just videos. A system that keeps your brand moving.",
-      description:
-        "We manage the process from ideas and scripts to production, editing, and publishing—so your content doesn't depend on last-minute effort.",
+      badge: "MOST POPULAR",
+      name: "Long-form",
+      tagline: "Shows and episodes, polished.",
+      description: "YouTube edits, podcast video, and interview cuts with a consistent brand look.",
       features: [
-        "Content strategy & creative direction",
-        "UGC and performance-ad creatives",
-        "Scripting, hooks & storyboarding",
-        "YouTube automation & channel operations",
-        "Multi-platform content repurposing",
-        "Production calendars & quality control",
-        "Scalable editing and creative teams",
-        "Best for growing brands & busy creators",
+        "YouTube long-form editing",
+        "Podcast & talking-head edits",
+        "Thumbnails & chapter-ready exports",
+        "Audio cleanup and leveling",
       ],
     },
     {
       frameImage: "/frame3.png",
-      name: "The Growth Systems Lab",
-      tagline: "Less manual work. Faster responses. More opportunities captured.",
-      description:
-        "We build AI-powered workflows that help businesses handle enquiries, follow up with leads, and automate repetitive operations.",
+      name: "Repurposing",
+      tagline: "One recording, many assets.",
+      description: "Turn each session into a batch of short- and long-form pieces across platforms.",
       features: [
-        "AI voice agents that can call leads",
-        "Automated appointment booking & reminders",
-        "AI reception and enquiry handling for clinics",
-        "Lead qualification & follow-up workflows",
-        "CRM integrations and workflow automation",
-        "AI-assisted content production systems",
-        "Best for clinics, service businesses & growing teams",
+        "Multi-platform clip packages",
+        "Carousels & cut-down variants",
+        "Custom editing style for your brand",
+        "Delivery cadence you can plan around",
       ],
     },
   ],
+  trial: {
+    title: "3-piece trial",
+    price: "$199",
+    description:
+      "Try the studio on three pieces of content. Credited to your first month when you continue.",
+    ctaLabel: "Start your trial",
+  },
+  alsoAvailable: {
+    frameImage: "/frame2.png",
+    name: "The Content Engine",
+    tagline: "Strategy through delivery—when you want more than editing.",
+    description:
+      "We manage ideas, scripts, production, editing, and publishing so content doesn't depend on last-minute effort.",
+    features: [
+      "Content strategy & creative direction",
+      "Scripting, hooks & storyboarding",
+      "UGC and performance-ad creatives",
+      "Multi-platform repurposing",
+      "Production calendars & quality control",
+    ],
+  },
 } as const;
 
 export const problemsSection = {
@@ -378,12 +425,11 @@ export const faqs = [
   {
     question: "Who do we work with?",
     answer:
-      "Brands, founders, creators, and businesses that take content seriously. From YouTube channels and podcasts to D2C brands and healthcare businesses, we partner with teams ready to turn creative into a competitive advantage. If you're looking for a long-term production partner, we're listening.",
+      "Founders, podcasters, and experts who publish video regularly and want editing and repurposing off their plate. If you record interviews, podcasts, or talking-head content and need a consistent production partner, we're a fit.",
   },
   {
     question: "Can we start with a trial?",
-    answer:
-      "We prefer building something that lasts. Our best work comes from understanding your brand, refining the workflow, and getting sharper with every delivery. We can discuss a scoped pilot where it makes sense, with ongoing partnerships designed around consistency and scale.",
+    answer: "Yes. 3 pieces for $199, credited to your first month.",
   },
   {
     question: "What makes Thr33 Frames different?",
@@ -401,18 +447,13 @@ export const faqs = [
       "That's where our systems come in. Whether you need a handful of polished videos or a recurring pipeline of short-form edits, long-form content, and UGC creatives, we build a workflow around your volume, quality standards, and deadlines.",
   },
   {
-    question: "Do you offer AI automation beyond content?",
-    answer:
-      "Yes. We also build AI-powered workflows for businesses, including voice-calling systems for clinics, lead follow-ups, appointment workflows, and other automations tailored to your operations. Every solution starts with the actual problem you're trying to solve.",
-  },
-  {
     question: "What if we need more than editing?",
     answer:
-      "That's exactly why we offer more than editing. We can support creative direction, scripting, UGC production, YouTube operations, content repurposing, and distribution workflows. You can engage us for a specific production need or build a broader partnership as you grow.",
+      "Our Content Engine option adds strategy, scripting, and end-to-end production support on top of editing—so you can hand off more of the process while keeping quality consistent.",
   },
   {
     question: "How do we get started?",
     answer:
-      "Tell us what you're building, what isn't working, and where you want to go. We'll understand your goals, identify the right services, and map out a production or automation plan that fits your business.",
+      "Book a quick call or start with the 3-piece trial. We'll learn how you record, what platforms you care about, and set up a month-to-month Content Studio workflow.",
   },
 ] as const;

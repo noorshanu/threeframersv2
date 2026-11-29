@@ -4,8 +4,10 @@ import Link from "next/link";
 import {
   ASSETS,
   CONTACT_EMAIL,
+  CONTACT_LINKEDIN_URL,
   CONTACT_PHONE,
   CONTACT_PHONE_DISPLAY,
+  CONTACT_WHATSAPP_URL,
   FOOTER_LINKS,
   SITE_NAME,
   SOCIAL_LINKS,
@@ -141,6 +143,22 @@ export function Footer() {
                 className="text-grey-2 no-underline transition-colors hover:text-accent"
               >
                 {CONTACT_PHONE_DISPLAY}
+              </a>
+              <a
+                href={CONTACT_WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-grey-2 no-underline transition-colors hover:text-accent"
+              >
+                Chat on WhatsApp
+              </a>
+              <a
+                href={CONTACT_LINKEDIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-grey-2 no-underline transition-colors hover:text-accent"
+              >
+                LinkedIn
               </a>
             </div>
           </div>

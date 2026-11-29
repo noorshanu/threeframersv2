@@ -1,5 +1,4 @@
 import { Button } from "@/components/ui/Button";
-import { CAL_DISCOVERY_URL } from "@/lib/constants";
 import { heroContent } from "@/lib/content";
 
 export function HeroContent() {
@@ -20,7 +19,7 @@ export function HeroContent() {
         </div>
 
         <div className="hero-cta mt-8">
-          <Button href={CAL_DISCOVERY_URL} external>
+          <Button bookCallPlacement="hero" external>
             {heroContent.ctaLabel}
           </Button>
         </div>

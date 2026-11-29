@@ -1,7 +1,6 @@
 import { FlywheelClient } from "@/components/sections/FlywheelClient";
 import { Button } from "@/components/ui/Button";
 import { SectionHeader } from "@/components/ui/SectionHeader";
-import { CAL_DISCOVERY_URL } from "@/lib/constants";
 import { repurposingSection } from "@/lib/content";
 
 export function Repurposing() {
@@ -30,8 +29,12 @@ export function Repurposing() {
 
       <div className="padding-global">
         <div className="container-large relative z-10 mt-14 flex justify-center md:mt-20">
-          <Button href={CAL_DISCOVERY_URL} external className="px-8 py-4 text-lg">
-            Book a Discovery Call
+          <Button
+            bookCallPlacement="repurposing"
+            external
+            className="px-8 py-4 text-lg"
+          >
+            Book an Intro Call
           </Button>
         </div>
       </div>

@@ -1,7 +1,6 @@
 import { HighlightQuote } from "@/components/ui/Accordion";
 import { Button } from "@/components/ui/Button";
 import { SectionHeader } from "@/components/ui/SectionHeader";
-import { CAL_DISCOVERY_URL } from "@/lib/constants";
 import { testimonials } from "@/lib/content";
 
 export function Testimonials() {
@@ -41,8 +40,8 @@ export function Testimonials() {
           </div>
 
           <div className="mt-12 flex justify-center">
-            <Button href={CAL_DISCOVERY_URL} external>
-              Book a Discovery Call
+            <Button bookCallPlacement="testimonials" external>
+              Book an Intro Call
             </Button>
           </div>
         </div>

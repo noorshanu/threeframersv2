@@ -16,12 +16,12 @@ export function ClientLogoMarquee({ className = "" }: ClientLogoMarqueeProps) {
       <div className="animate-marquee flex w-max items-center gap-8 group-hover:[animation-play-state:paused]">
         {logos.map((logo, index) => (
           <div
-            key={`${logo}-${index}`}
+            key={`${logo.src}-${index}`}
             className="flex h-12 shrink-0 items-center px-4"
           >
             <Image
-              src={logo}
-              alt="Client logo"
+              src={logo.src}
+              alt={`${logo.alt} logo`}
               width={200}
               height={48}
               sizes="(max-width: 768px) 120px, 200px"

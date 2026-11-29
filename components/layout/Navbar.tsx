@@ -5,12 +5,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 import { Button } from "@/components/ui/Button";
-import {
-  ASSETS,
-  CAL_DISCOVERY_URL,
-  NAV_LINKS,
-  SITE_NAME,
-} from "@/lib/constants";
+import { ASSETS, NAV_LINKS, SITE_NAME } from "@/lib/constants";
 
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -88,8 +83,8 @@ export function Navbar() {
             ))}
           </div>
           <div className="ml-4">
-            <Button href={CAL_DISCOVERY_URL} external>
-              Contact
+            <Button bookCallPlacement="navbar" external>
+              Book an Intro Call
             </Button>
           </div>
         </nav>
@@ -132,11 +127,11 @@ export function Navbar() {
             ))}
             <div className="pt-4">
               <Button
-                href={CAL_DISCOVERY_URL}
+                bookCallPlacement="navbar-mobile"
                 external
                 className="w-full justify-center"
               >
-                Contact
+                Book an Intro Call
               </Button>
             </div>
           </div>

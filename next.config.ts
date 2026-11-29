@@ -1,7 +1,31 @@
 import type { NextConfig } from "next";
 
+const primaryHost = "www.thr33framess.com";
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "thr33frames.com" }],
+        destination: `https://${primaryHost}/:path*`,
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.thr33frames.com" }],
+        destination: `https://${primaryHost}/:path*`,
+        permanent: true,
+      },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "thr33framess.com" }],
+        destination: `https://${primaryHost}/:path*`,
+        permanent: true,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {

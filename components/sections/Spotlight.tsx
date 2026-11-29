@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/Button";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { VideoEmbed } from "@/components/ui/VideoEmbed";
-import { CAL_DISCOVERY_URL } from "@/lib/constants";
 import { spotlightSection } from "@/lib/content";
 
 export function Spotlight() {
@@ -18,8 +17,8 @@ export function Spotlight() {
               <p className="mt-4 text-lg">{spotlightSection.description}</p>
               <p className="mt-2 text-grey-2">{spotlightSection.subtext}</p>
               <div className="mt-8">
-                <Button href={CAL_DISCOVERY_URL} external>
-                  Book a Discovery Call
+                <Button bookCallPlacement="spotlight" external>
+                  Book an Intro Call
                 </Button>
               </div>
             </div>

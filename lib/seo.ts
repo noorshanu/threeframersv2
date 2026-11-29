@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 
+import { getBookingUrl } from "./booking";
 import {
   ASSETS,
-  CAL_DISCOVERY_URL,
   CONTACT_EMAIL,
   CONTACT_PHONE,
   SITE_DESCRIPTION,
@@ -11,27 +11,19 @@ import {
   SOCIAL_LINKS,
 } from "./constants";
 
+const defaultTitle = `Video Editing for Founders & Podcasters | ${SITE_NAME}`;
+
 export function getSiteMetadata(): Metadata {
-  const title = `Homepage | ${SITE_NAME}`;
-  const description = SITE_DESCRIPTION;
+  const ogImageUrl = new URL(ASSETS.ogImage, SITE_URL).href;
 
   return {
     metadataBase: new URL(SITE_URL),
     title: {
-      default: title,
+      default: defaultTitle,
       template: `%s | ${SITE_NAME}`,
     },
-    description,
+    description: SITE_DESCRIPTION,
     applicationName: SITE_NAME,
-    keywords: [
-      "content production",
-      "video editing",
-      "personal brand",
-      "social media content",
-      "podcast editing",
-      "content agency",
-      "Thr33 Frames",
-    ],
     authors: [{ name: SITE_NAME, url: SITE_URL }],
     creator: SITE_NAME,
     publisher: SITE_NAME,
@@ -44,22 +36,22 @@ export function getSiteMetadata(): Metadata {
       locale: "en_US",
       url: SITE_URL,
       siteName: SITE_NAME,
-      title,
-      description,
+      title: defaultTitle,
+      description: SITE_DESCRIPTION,
       images: [
         {
-          url: ASSETS.webclip,
-          width: 512,
-          height: 512,
-          alt: `${SITE_NAME} logo`,
+          url: ogImageUrl,
+          width: 1200,
+          height: 630,
+          alt: `${SITE_NAME} — video editing for founders and podcasters`,
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title,
-      description,
-      images: [ASSETS.webclip],
+      title: defaultTitle,
+      description: SITE_DESCRIPTION,
+      images: [ogImageUrl],
     },
     robots: {
       index: true,
@@ -83,6 +75,7 @@ export function getSiteMetadata(): Metadata {
 
 export function getOrganizationJsonLd() {
   const sameAs = SOCIAL_LINKS.map((link) => link.href);
+  const bookingUrl = getBookingUrl({ placement: "schema" });
 
   return {
     "@context": "https://schema.org",
@@ -93,13 +86,14 @@ export function getOrganizationJsonLd() {
         name: SITE_NAME,
         url: SITE_URL,
         logo: new URL(ASSETS.logo, SITE_URL).href,
+        image: new URL(ASSETS.ogImage, SITE_URL).href,
         sameAs,
         contactPoint: {
           "@type": "ContactPoint",
           contactType: "sales",
           email: CONTACT_EMAIL,
           telephone: CONTACT_PHONE,
-          url: CAL_DISCOVERY_URL,
+          url: bookingUrl,
         },
       },
       {
@@ -114,20 +108,53 @@ export function getOrganizationJsonLd() {
         inLanguage: "en-US",
       },
       {
+        "@type": "Service",
+        "@id": `${SITE_URL}/#content-studio`,
+        name: "Video editing and content repurposing",
+        description: SITE_DESCRIPTION,
+        url: `${SITE_URL}/#section_process`,
+        provider: {
+          "@id": `${SITE_URL}/#organization`,
+        },
+        areaServed: {
+          "@type": "Place",
+          name: "Worldwide",
+        },
+        serviceType: [
+          "Short-form video editing",
+          "Long-form video editing",
+          "Podcast video editing",
+          "Content repurposing",
+        ],
+        audience: {
+          "@type": "Audience",
+          audienceType: "Founders, podcasters, and experts",
+        },
+      },
+      {
         "@type": "ProfessionalService",
-        "@id": `${SITE_URL}/#service`,
+        "@id": `${SITE_URL}/#professional-service`,
         name: SITE_NAME,
         url: SITE_URL,
         description: SITE_DESCRIPTION,
+        image: new URL(ASSETS.ogImage, SITE_URL).href,
         areaServed: "Worldwide",
-        serviceType: [
-          "Video editing",
-          "Content production",
-          "Social media content",
-          "Podcast repurposing",
-        ],
+        priceRange: "$$$",
+        serviceType: "Video production and editing",
         provider: {
           "@id": `${SITE_URL}/#organization`,
+        },
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Content Studio",
+          itemListElement: [
+            {
+              "@type": "Offer",
+              itemOffered: {
+                "@id": `${SITE_URL}/#content-studio`,
+              },
+            },
+          ],
         },
       },
     ],
