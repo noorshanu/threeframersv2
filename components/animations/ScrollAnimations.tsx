@@ -16,7 +16,15 @@ export function ScrollAnimations() {
 
       const cardEls = gsap.utils.toArray<HTMLElement>("[data-card-reveal]");
       const sectionEls = gsap.utils.toArray<HTMLElement>(
-        "main > section:not(:first-child):not(#flywheel-section):not(#section_solutions)"
+        [
+          "main > section:not(:first-child)",
+          ":not(#flywheel-section)",
+          ":not(#section_solutions)",
+          ":not(#section_work)",
+          ":not(#section_viral)",
+          ":not(#section_longform)",
+          ":not(#section_spotlight)",
+        ].join("")
       );
 
       if (cardEls.length > 0) {
@@ -50,7 +58,15 @@ export function ScrollAnimations() {
 
       if (sectionEls.length > 0) {
         ScrollTrigger.batch(
-          "main > section:not(:first-child):not(#flywheel-section):not(#section_solutions)",
+          [
+            "main > section:not(:first-child)",
+            ":not(#flywheel-section)",
+            ":not(#section_solutions)",
+            ":not(#section_work)",
+            ":not(#section_viral)",
+            ":not(#section_longform)",
+            ":not(#section_spotlight)",
+          ].join(""),
           {
             onEnter: (elements) => {
               gsap.fromTo(

@@ -1,4 +1,10 @@
 import { CDN_BASE } from "./constants";
+import {
+  longFormClips,
+  spotlightClip,
+  viralShortClips,
+  viralWideClip,
+} from "./cloudinary-videos";
 import { FLYWHEEL_RING } from "./flywheel-assets";
 
 export const heroContent = {
@@ -187,23 +193,15 @@ export const viralSection = {
   titleHighlight: "edits that go viral",
   description:
     "The unparalleled production standard behind the biggest names in media. Podcasts. Shows. Long form. We got it all. Built for the big picture.\n\nHigh-retention YouTube videos, cinematic brand films, podcast edits and B2B content built to make an impact.",
-  videos: [
-    "https://play.gumlet.io/embed/69f733741dfaccdc957ab32f?background=false&autoplay=true&loop=true&disable_player_controls=false",
-    "https://play.gumlet.io/embed/698b8d45873071aec5f38ae9?background=false&autoplay=true&loop=true&disable_player_controls=false",
-    "https://play.gumlet.io/embed/69f733741dfaccdc957ab331?background=false&autoplay=true&loop=true&disable_player_controls=false",
-    "https://play.gumlet.io/embed/69c250aac98b51e9c56f927e?background=false&autoplay=true&loop=true&disable_player_controls=false",
-  ],
+  wideVideo: viralWideClip,
+  videos: viralShortClips,
 } as const;
 
 export const longFormSection = {
   title: "Long form that sets",
   titleHighlight: "the standard",
   description: "Podcast trailers. YouTube Edits. B2B videos. Brand Films.",
-  videos: [
-    "https://play.gumlet.io/embed/68f85abb2bf0beb9829a7edd?background=false&autoplay=true&loop=true&disableControls=false",
-    "https://play.gumlet.io/embed/68f85abb368a81dfff8d0f88?background=false&autoplay=true&loop=true&disableControls=false",
-    "https://play.gumlet.io/embed/698b8f4e873071aec5f3dd7d?background=false&autoplay=true&loop=true&disable_player_controls=false",
-  ],
+  videos: longFormClips,
 } as const;
 
 export const spotlightSection = {
@@ -212,8 +210,7 @@ export const spotlightSection = {
   description:
     "We produce high grade launch videos for funded startups and media businesses.",
   subtext: "More proof of work in stealth. Reach out for info.",
-  video:
-    "https://play.gumlet.io/embed/68f85afe24f455e32d0dbc20?background=false&autoplay=true&loop=true&disableControls=false",
+  video: spotlightClip,
 } as const;
 
 export const spotlightReviews = [

@@ -4,7 +4,7 @@ import { longFormSection } from "@/lib/content";
 
 export function LongForm() {
   return (
-    <section className="py-16 md:py-20">
+    <section id="section_longform" className="py-16 md:py-20">
       <div className="padding-global">
         <div className="container-large">
           <div className="mb-10 max-w-3xl">

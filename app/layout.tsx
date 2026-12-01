@@ -55,6 +55,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
         <link rel="dns-prefetch" href="https://cdn.prod.website-files.com" />
         <link rel="dns-prefetch" href="https://play.gumlet.io" />
+        <link rel="dns-prefetch" href="https://res.cloudinary.com" />
       </head>
       <body className="min-h-full bg-background text-white">
         <SiteAnalytics />

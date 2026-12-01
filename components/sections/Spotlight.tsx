@@ -5,7 +5,7 @@ import { spotlightSection } from "@/lib/content";
 
 export function Spotlight() {
   return (
-    <section className="relative z-[2] py-16 md:py-24">
+    <section id="section_spotlight" className="relative z-[2] py-16 md:py-24">
       <div className="padding-global">
         <div className="container-large">
           <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-20">
