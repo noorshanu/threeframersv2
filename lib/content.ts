@@ -4,6 +4,7 @@ import {
   spotlightClip,
   viralShortClips,
   viralWideClip,
+  workClips,
 } from "./cloudinary-videos";
 import { FLYWHEEL_RING } from "./flywheel-assets";
 
@@ -109,12 +110,7 @@ export const workSection = {
   description:
     "Great content doesn't happen by accident. We turn raw footage, rough ideas, and ambitious concepts into a production machine built for consistency, crafted for attention, and designed to keep your brand one step ahead.",
   closing: "Less chaos. Better cuts. Bigger impact.",
-  videos: [
-    "https://play.gumlet.io/embed/6a6b877c921259f4eaf050ca?background=false&autoplay=true&loop=true&disableControls=false",
-    "https://play.gumlet.io/embed/6a6b877c88fd78cc8e3a6f0f?background=false&autoplay=true&loop=true&disableControls=false",
-    "https://play.gumlet.io/embed/6a6b877c88fd78cc8e3a6f0b?background=false&autoplay=true&loop=true&disableControls=false",
-    "https://play.gumlet.io/embed/6a6b877c88fd78cc8e3a6f05?background=false&autoplay=true&loop=true&disableControls=false",
-  ],
+  videos: workClips,
 } as const;
 
 /** Platforms on the flywheel orbit (clockwise from top). */
