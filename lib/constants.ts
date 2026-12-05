@@ -13,7 +13,7 @@ export const CONTACT_PHONE_DISPLAY = "+91 96692 23715";
 export const CONTACT_WHATSAPP_URL = `https://wa.me/${CONTACT_PHONE.replace(/\D/g, "")}`;
 export const CONTACT_LINKEDIN_URL =
   process.env.NEXT_PUBLIC_LINKEDIN_URL ??
-  "https://www.linkedin.com/company/thr33frames/";
+  "https://www.linkedin.com/company/thr33framess/";
 export const CDN_BASE =
   "https://cdn.prod.website-files.com/6778043699a2f913f47628dd";
 
